@@ -14,7 +14,6 @@
 
 (function () {
 
-  var GH = '<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">';
   var GARANTE = '<a href="https://www.garanteprivacy.it" target="_blank" rel="noopener">Garante per la protezione dei dati personali</a>';
 
   const TRANSLATIONS = {
@@ -45,7 +44,7 @@
       country: "Italy",
       tax_code: "Tax code",
       s2_title: "2. Hosting and technical data",
-      s2_text: "The website is hosted on GitHub Pages (GitHub, Inc.). When you open a page, GitHub automatically records your IP address for security purposes and to keep the service running. We do not have access to this data. More information: " + GH + "GitHub Privacy Statement</a>.",
+      s2_text: "The website is hosted by an external hosting provider. When you open a page, the provider automatically records your IP address for security purposes and to keep the service running. We do not have access to this data.",
       s3_title: "3. Cookies and browser memory",
       s3_text: "The website uses no cookies and no statistics or advertising tools. It only stores two preferences in your browser, so you do not have to choose them again: the language and the text size. They never leave your device and you can delete them by clearing your browser data.",
       s4_title: "4. Links to other websites",
@@ -84,7 +83,7 @@
       country: "Italia",
       tax_code: "Codice fiscale",
       s2_title: "2. Ospitalità del sito e dati tecnici",
-      s2_text: "Il sito è ospitato su GitHub Pages (GitHub, Inc.). Quando apri una pagina, GitHub registra automaticamente il tuo indirizzo IP per motivi di sicurezza e per il funzionamento del servizio. Noi non abbiamo accesso a questi dati. Maggiori informazioni: " + GH + "informativa privacy di GitHub</a>.",
+      s2_text: "Il sito è ospitato da un fornitore esterno di servizi di hosting. Quando apri una pagina, il fornitore registra automaticamente il tuo indirizzo IP per motivi di sicurezza e per il funzionamento del servizio. Noi non abbiamo accesso a questi dati.",
       s3_title: "3. Cookie e memoria del browser",
       s3_text: "Il sito non usa cookie né strumenti di statistica o di pubblicità. Salva nel tuo browser soltanto due preferenze, per non doverle scegliere ogni volta: la lingua e la grandezza del testo. Non escono mai dal tuo dispositivo e puoi cancellarle svuotando i dati del browser.",
       s4_title: "4. Link ad altri siti",
@@ -123,7 +122,7 @@
       country: "Włochy",
       tax_code: "Numer identyfikacji podatkowej",
       s2_title: "2. Hosting i dane techniczne",
-      s2_text: "Strona jest hostowana w serwisie GitHub Pages (GitHub, Inc.). Gdy otwierasz stronę, GitHub automatycznie zapisuje Twój adres IP ze względów bezpieczeństwa i w celu działania usługi. Nie mamy dostępu do tych danych. Więcej informacji: " + GH + "polityka prywatności GitHub</a>.",
+      s2_text: "Strona jest hostowana przez zewnętrznego dostawcę usług hostingowych. Gdy otwierasz stronę, dostawca automatycznie zapisuje Twój adres IP ze względów bezpieczeństwa i w celu działania usługi. Nie mamy dostępu do tych danych.",
       s3_title: "3. Pliki cookie i pamięć przeglądarki",
       s3_text: "Strona nie używa plików cookie ani narzędzi statystycznych czy reklamowych. Zapisuje w Twojej przeglądarce tylko dwie preferencje, abyś nie musiał(a) wybierać ich za każdym razem: język i wielkość tekstu. Nigdy nie opuszczają Twojego urządzenia i możesz je usunąć, czyszcząc dane przeglądarki.",
       s4_title: "4. Linki do innych stron",
@@ -162,7 +161,7 @@
       country: "Italien",
       tax_code: "Steuernummer",
       s2_title: "2. Hosting und technische Daten",
-      s2_text: "Die Website wird bei GitHub Pages (GitHub, Inc.) gehostet. Wenn Sie eine Seite öffnen, speichert GitHub automatisch Ihre IP-Adresse aus Sicherheitsgründen und für den Betrieb des Dienstes. Wir haben keinen Zugriff auf diese Daten. Weitere Informationen: " + GH + "Datenschutzerklärung von GitHub</a>.",
+      s2_text: "Die Website wird von einem externen Hosting-Anbieter bereitgestellt. Wenn Sie eine Seite öffnen, speichert der Anbieter automatisch Ihre IP-Adresse aus Sicherheitsgründen und für den Betrieb des Dienstes. Wir haben keinen Zugriff auf diese Daten.",
       s3_title: "3. Cookies und Browserspeicher",
       s3_text: "Die Website verwendet keine Cookies und keine Statistik- oder Werbewerkzeuge. Sie speichert in Ihrem Browser nur zwei Einstellungen, damit Sie sie nicht jedes Mal neu wählen müssen: die Sprache und die Textgröße. Sie verlassen nie Ihr Gerät und Sie können sie löschen, indem Sie die Browserdaten löschen.",
       s4_title: "4. Links zu anderen Websites",
@@ -201,7 +200,7 @@
       country: "Itālija",
       tax_code: "Nodokļu maksātāja kods",
       s2_title: "2. Mitināšana un tehniskie dati",
-      s2_text: "Vietne tiek mitināta GitHub Pages (GitHub, Inc.). Kad atverat lapu, GitHub drošības nolūkos un pakalpojuma darbībai automātiski reģistrē jūsu IP adresi. Mums nav piekļuves šiem datiem. Vairāk informācijas: " + GH + "GitHub privātuma paziņojums</a>.",
+      s2_text: "Vietni mitina ārējs mitināšanas pakalpojumu sniedzējs. Kad atverat lapu, pakalpojumu sniedzējs drošības nolūkos un pakalpojuma darbībai automātiski reģistrē jūsu IP adresi. Mums nav piekļuves šiem datiem.",
       s3_title: "3. Sīkdatnes un pārlūka atmiņa",
       s3_text: "Vietne neizmanto sīkdatnes, statistikas vai reklāmas rīkus. Tā jūsu pārlūkā saglabā tikai divus iestatījumus, lai jums tie nebūtu jāizvēlas katru reizi: valodu un teksta lielumu. Tie nekad neatstāj jūsu ierīci, un tos var izdzēst, notīrot pārlūka datus.",
       s4_title: "4. Saites uz citām vietnēm",
