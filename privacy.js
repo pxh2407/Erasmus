@@ -15,7 +15,7 @@
     if (!sub || sub.querySelector('.footer__privacy')) return;
     var link = document.createElement('a');
     link.className = 'footer__privacy';
-    link.href = new URL('Privacy/Privacy.html', script.src).href;
+    link.href = new URL('Privacy/', script.src).href;
     link.style.color = 'inherit';
     sub.appendChild(document.createTextNode(' · '));
     sub.appendChild(link);
